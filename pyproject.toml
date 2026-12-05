@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-ledger"
+version = "0.1.0"
+description = "Append-only evidence ledger for web PDF accessibility findings."
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+pdf-ledger = "pdf_ledger.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

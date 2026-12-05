@@ -1,0 +1,2072 @@
+{
+  "fixture_version": "0.1",
+  "description": "Synthetic identity/edge-case runs for pdf-ledger v0.1. No PDF content; records are hand-authored to exercise paths the real Issue #305 fixture cannot reach.",
+  "covers": [
+    "TC-12 missing hash",
+    "TC-13 Accessible null without BrokenFile",
+    "TC-20 four-run present/absent/absent/present",
+    "TC-21 duplicate content hash",
+    "TC-22 same URL changed content"
+  ],
+  "site": "synthetic.example.gov",
+  "document_ids_expected": {
+    "sequence": "https://synthetic.example.gov/docs/sequence.pdf",
+    "changing": "https://synthetic.example.gov/docs/changing.pdf",
+    "dup_a": "https://synthetic.example.gov/docs/dup-a.pdf",
+    "dup_b": "https://synthetic.example.gov/docs/dup-b.pdf",
+    "missing_hash": "https://synthetic.example.gov/docs/missing-hash.pdf",
+    "accessible_null": "https://synthetic.example.gov/docs/accessible-null.pdf",
+    "normal": "https://synthetic.example.gov/docs/normal.pdf"
+  },
+  "hashes": {
+    "H1": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "H2": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "H3": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "DUP": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+    "H4_sequence": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "H5_accessible_null": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+  },
+  "runs": [
+    {
+      "run_id": "2026-01-01T00:00:00+00:00",
+      "report": {
+        "summary": {
+          "generated_at": "2026-01-01T00:00:00+00:00",
+          "total_files": 7,
+          "analysed": 7,
+          "pending": 0,
+          "errored": 0,
+          "accessible": 1,
+          "issues_found": 0,
+          "totally_inaccessible": 0,
+          "broken": 0,
+          "exempt": 0,
+          "sites": {
+            "synthetic.example.gov": 7
+          },
+          "engines": {
+            "bloom": 7
+          },
+          "pages_crawled": 10
+        },
+        "comparison": {
+          "comparable_files": 7
+        },
+        "files": [
+          {
+            "url": "https://synthetic.example.gov/docs/normal.pdf",
+            "md5": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "file_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "file_size_bytes": 12345,
+            "filename": "normal.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "normal.pdf",
+              "Accessible": false,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": "Fail",
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "normal.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "normal.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          },
+          {
+            "url": "https://synthetic.example.gov/docs/missing-hash.pdf",
+            "md5": null,
+            "file_hash": null,
+            "file_size_bytes": 12345,
+            "filename": "missing-hash.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "missing-hash.pdf",
+              "Accessible": false,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": "Fail",
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "missing-hash.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "missing-hash.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          },
+          {
+            "url": "https://synthetic.example.gov/docs/accessible-null.pdf",
+            "md5": "ffffffffffffffffffffffffffffffff",
+            "file_hash": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "file_size_bytes": 12345,
+            "filename": "accessible-null.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "accessible-null.pdf",
+              "Accessible": null,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": null,
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "accessible-null.pdf",
+                  "Accessible": null,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": null,
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "accessible-null.pdf",
+                  "Accessible": null,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": null,
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          },
+          {
+            "url": "https://synthetic.example.gov/docs/dup-a.pdf",
+            "md5": "dddddddddddddddddddddddddddddddd",
+            "file_hash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+            "file_size_bytes": 12345,
+            "filename": "dup-a.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "dup-a.pdf",
+              "Accessible": false,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": "Fail",
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "dup-a.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "dup-a.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          },
+          {
+            "url": "https://synthetic.example.gov/docs/dup-b.pdf",
+            "md5": "dddddddddddddddddddddddddddddddd",
+            "file_hash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+            "file_size_bytes": 12345,
+            "filename": "dup-b.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "dup-b.pdf",
+              "Accessible": false,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": "Fail",
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "dup-b.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "dup-b.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          },
+          {
+            "url": "https://synthetic.example.gov/docs/changing.pdf",
+            "md5": "cccccccccccccccccccccccccccccccc",
+            "file_hash": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+            "file_size_bytes": 12345,
+            "filename": "changing.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "changing.pdf",
+              "Accessible": false,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": "Fail",
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "changing.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "changing.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          },
+          {
+            "url": "https://synthetic.example.gov/docs/sequence.pdf",
+            "md5": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "file_hash": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "file_size_bytes": 12345,
+            "filename": "sequence.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "sequence.pdf",
+              "Accessible": true,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": "Pass",
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "sequence.pdf",
+                  "Accessible": true,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Pass",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "sequence.pdf",
+                  "Accessible": true,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Pass",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          }
+        ]
+      }
+    },
+    {
+      "run_id": "2026-01-02T00:00:00+00:00",
+      "report": {
+        "summary": {
+          "generated_at": "2026-01-02T00:00:00+00:00",
+          "total_files": 6,
+          "analysed": 6,
+          "pending": 0,
+          "errored": 0,
+          "accessible": 0,
+          "issues_found": 0,
+          "totally_inaccessible": 0,
+          "broken": 0,
+          "exempt": 0,
+          "sites": {
+            "synthetic.example.gov": 6
+          },
+          "engines": {
+            "bloom": 6
+          },
+          "pages_crawled": 10
+        },
+        "comparison": {
+          "comparable_files": 6
+        },
+        "files": [
+          {
+            "url": "https://synthetic.example.gov/docs/normal.pdf",
+            "md5": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "file_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "file_size_bytes": 12345,
+            "filename": "normal.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "normal.pdf",
+              "Accessible": false,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": "Fail",
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "normal.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "normal.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          },
+          {
+            "url": "https://synthetic.example.gov/docs/missing-hash.pdf",
+            "md5": null,
+            "file_hash": null,
+            "file_size_bytes": 12345,
+            "filename": "missing-hash.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "missing-hash.pdf",
+              "Accessible": false,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": "Fail",
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "missing-hash.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "missing-hash.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          },
+          {
+            "url": "https://synthetic.example.gov/docs/accessible-null.pdf",
+            "md5": "ffffffffffffffffffffffffffffffff",
+            "file_hash": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "file_size_bytes": 12345,
+            "filename": "accessible-null.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "accessible-null.pdf",
+              "Accessible": null,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": null,
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "accessible-null.pdf",
+                  "Accessible": null,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": null,
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "accessible-null.pdf",
+                  "Accessible": null,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": null,
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          },
+          {
+            "url": "https://synthetic.example.gov/docs/dup-a.pdf",
+            "md5": "dddddddddddddddddddddddddddddddd",
+            "file_hash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+            "file_size_bytes": 12345,
+            "filename": "dup-a.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "dup-a.pdf",
+              "Accessible": false,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": "Fail",
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "dup-a.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "dup-a.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          },
+          {
+            "url": "https://synthetic.example.gov/docs/dup-b.pdf",
+            "md5": "dddddddddddddddddddddddddddddddd",
+            "file_hash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+            "file_size_bytes": 12345,
+            "filename": "dup-b.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "dup-b.pdf",
+              "Accessible": false,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": "Fail",
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "dup-b.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "dup-b.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          },
+          {
+            "url": "https://synthetic.example.gov/docs/changing.pdf",
+            "md5": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "file_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "file_size_bytes": 12345,
+            "filename": "changing.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "changing.pdf",
+              "Accessible": false,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": "Fail",
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "changing.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "changing.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          }
+        ]
+      }
+    },
+    {
+      "run_id": "2026-01-03T00:00:00+00:00",
+      "report": {
+        "summary": {
+          "generated_at": "2026-01-03T00:00:00+00:00",
+          "total_files": 6,
+          "analysed": 6,
+          "pending": 0,
+          "errored": 0,
+          "accessible": 0,
+          "issues_found": 0,
+          "totally_inaccessible": 0,
+          "broken": 0,
+          "exempt": 0,
+          "sites": {
+            "synthetic.example.gov": 6
+          },
+          "engines": {
+            "bloom": 6
+          },
+          "pages_crawled": 10
+        },
+        "comparison": {
+          "comparable_files": 6
+        },
+        "files": [
+          {
+            "url": "https://synthetic.example.gov/docs/normal.pdf",
+            "md5": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "file_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "file_size_bytes": 12345,
+            "filename": "normal.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "normal.pdf",
+              "Accessible": false,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": "Fail",
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "normal.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "normal.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          },
+          {
+            "url": "https://synthetic.example.gov/docs/missing-hash.pdf",
+            "md5": null,
+            "file_hash": null,
+            "file_size_bytes": 12345,
+            "filename": "missing-hash.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "missing-hash.pdf",
+              "Accessible": false,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": "Fail",
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "missing-hash.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "missing-hash.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          },
+          {
+            "url": "https://synthetic.example.gov/docs/accessible-null.pdf",
+            "md5": "ffffffffffffffffffffffffffffffff",
+            "file_hash": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "file_size_bytes": 12345,
+            "filename": "accessible-null.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "accessible-null.pdf",
+              "Accessible": null,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": null,
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "accessible-null.pdf",
+                  "Accessible": null,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": null,
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "accessible-null.pdf",
+                  "Accessible": null,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": null,
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          },
+          {
+            "url": "https://synthetic.example.gov/docs/dup-a.pdf",
+            "md5": "dddddddddddddddddddddddddddddddd",
+            "file_hash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+            "file_size_bytes": 12345,
+            "filename": "dup-a.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "dup-a.pdf",
+              "Accessible": false,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": "Fail",
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "dup-a.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "dup-a.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          },
+          {
+            "url": "https://synthetic.example.gov/docs/dup-b.pdf",
+            "md5": "dddddddddddddddddddddddddddddddd",
+            "file_hash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+            "file_size_bytes": 12345,
+            "filename": "dup-b.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "dup-b.pdf",
+              "Accessible": false,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": "Fail",
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "dup-b.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "dup-b.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          },
+          {
+            "url": "https://synthetic.example.gov/docs/changing.pdf",
+            "md5": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "file_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "file_size_bytes": 12345,
+            "filename": "changing.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "changing.pdf",
+              "Accessible": false,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": "Fail",
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "changing.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "changing.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          }
+        ]
+      }
+    },
+    {
+      "run_id": "2026-01-04T00:00:00+00:00",
+      "report": {
+        "summary": {
+          "generated_at": "2026-01-04T00:00:00+00:00",
+          "total_files": 7,
+          "analysed": 7,
+          "pending": 0,
+          "errored": 0,
+          "accessible": 1,
+          "issues_found": 0,
+          "totally_inaccessible": 0,
+          "broken": 0,
+          "exempt": 0,
+          "sites": {
+            "synthetic.example.gov": 7
+          },
+          "engines": {
+            "bloom": 7
+          },
+          "pages_crawled": 10
+        },
+        "comparison": {
+          "comparable_files": 7
+        },
+        "files": [
+          {
+            "url": "https://synthetic.example.gov/docs/normal.pdf",
+            "md5": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "file_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "file_size_bytes": 12345,
+            "filename": "normal.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "normal.pdf",
+              "Accessible": false,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": "Fail",
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "normal.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "normal.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          },
+          {
+            "url": "https://synthetic.example.gov/docs/missing-hash.pdf",
+            "md5": null,
+            "file_hash": null,
+            "file_size_bytes": 12345,
+            "filename": "missing-hash.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "missing-hash.pdf",
+              "Accessible": false,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": "Fail",
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "missing-hash.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "missing-hash.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          },
+          {
+            "url": "https://synthetic.example.gov/docs/accessible-null.pdf",
+            "md5": "ffffffffffffffffffffffffffffffff",
+            "file_hash": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "file_size_bytes": 12345,
+            "filename": "accessible-null.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "accessible-null.pdf",
+              "Accessible": null,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": null,
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "accessible-null.pdf",
+                  "Accessible": null,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": null,
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "accessible-null.pdf",
+                  "Accessible": null,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": null,
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          },
+          {
+            "url": "https://synthetic.example.gov/docs/dup-a.pdf",
+            "md5": "dddddddddddddddddddddddddddddddd",
+            "file_hash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+            "file_size_bytes": 12345,
+            "filename": "dup-a.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "dup-a.pdf",
+              "Accessible": false,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": "Fail",
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "dup-a.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "dup-a.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          },
+          {
+            "url": "https://synthetic.example.gov/docs/dup-b.pdf",
+            "md5": "dddddddddddddddddddddddddddddddd",
+            "file_hash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+            "file_size_bytes": 12345,
+            "filename": "dup-b.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "dup-b.pdf",
+              "Accessible": false,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": "Fail",
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "dup-b.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "dup-b.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          },
+          {
+            "url": "https://synthetic.example.gov/docs/changing.pdf",
+            "md5": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "file_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "file_size_bytes": 12345,
+            "filename": "changing.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "changing.pdf",
+              "Accessible": false,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": "Fail",
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "changing.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "changing.pdf",
+                  "Accessible": false,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Fail",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          },
+          {
+            "url": "https://synthetic.example.gov/docs/sequence.pdf",
+            "md5": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "file_hash": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "file_size_bytes": 12345,
+            "filename": "sequence.pdf",
+            "site": "synthetic.example.gov",
+            "crawled_at": "2026-01-01T00:00:00+00:00",
+            "status": "analysed",
+            "report": {
+              "Site": "synthetic.example.gov",
+              "File": "sequence.pdf",
+              "Accessible": true,
+              "TotallyInaccessible": false,
+              "BrokenFile": null,
+              "TaggedTest": "Pass",
+              "EmptyTextTest": "Pass",
+              "ProtectedTest": "Pass",
+              "TitleTest": "Fail",
+              "LanguageTest": "Pass",
+              "BookmarksTest": "Pass",
+              "Exempt": false,
+              "Pages": 5,
+              "PDFVersion": "1.7"
+            },
+            "errors": [],
+            "analyses": {
+              "original": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "sequence.pdf",
+                  "Accessible": true,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Pass",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              },
+              "bloom": {
+                "status": "analysed",
+                "report": {
+                  "Site": "synthetic.example.gov",
+                  "File": "sequence.pdf",
+                  "Accessible": true,
+                  "TotallyInaccessible": false,
+                  "BrokenFile": null,
+                  "TaggedTest": "Pass",
+                  "EmptyTextTest": "Pass",
+                  "ProtectedTest": "Pass",
+                  "TitleTest": "Fail",
+                  "LanguageTest": "Pass",
+                  "BookmarksTest": "Pass",
+                  "Exempt": false,
+                  "Pages": 5,
+                  "PDFVersion": "1.7"
+                },
+                "errors": [],
+                "analysed_at": "2026-01-01T00:00:00+00:00"
+              }
+            },
+            "engine": "bloom",
+            "engine_status": "analysed",
+            "notes": "synthetic"
+          }
+        ]
+      }
+    }
+  ],
+  "notes_on_hashes": "Each non-duplicate document carries a unique hash. Only dup-a.pdf and dup-b.pdf intentionally share DUP so the collision path is exercised. changing.pdf moves H3->H2 between runs."
+}
